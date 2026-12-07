@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-07T07:50:42+00:00",
+  "updated_at_utc": "2026-12-07T21:44:31+00:00",
   "period_start": "2025-06-01",
-  "latest_scene_date": "2026-11-19",
-  "scenes_available": 30,
-  "scenes_used": 29,
-  "mean_area_a_c": 42.15,
-  "mean_area_r_c": 40.28,
-  "mean_difference_c": 1.87,
+  "latest_scene_date": "2026-12-05",
+  "scenes_available": 31,
+  "scenes_used": 30,
+  "mean_area_a_c": 41.73,
+  "mean_area_r_c": 39.88,
+  "mean_difference_c": 1.85,
   "ndvi_area_a": 0.029,
   "ndvi_area_r": 0.235,
   "area_a_bounds": [
@@ -195,6 +195,12 @@
       "area_a_c": 34.2,
       "area_r_c": 32.92,
       "difference_c": 1.28
+    },
+    {
+      "date": "2026-12-05",
+      "area_a_c": 29.49,
+      "area_r_c": 28.25,
+      "difference_c": 1.24
     }
   ]
 }
