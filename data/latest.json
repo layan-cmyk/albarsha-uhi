@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T07:05:59+00:00",
+  "updated_at_utc": "2026-12-23T14:49:53+00:00",
   "period_start": "2025-06-01",
   "latest_scene_date": "2026-12-05",
   "scenes_available": 31,
@@ -8,7 +8,7 @@
   "mean_area_r_c": 39.88,
   "mean_difference_c": 1.85,
   "ndvi_area_a": 0.029,
-  "ndvi_area_r": 0.235,
+  "ndvi_area_r": 0.234,
   "area_a_bounds": [
     55.2004,
     25.1114,
